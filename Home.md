@@ -1,19 +1,19 @@
-What is the game: A Flappy bird like game, where the player must avoid incoming obstacles/enemies.
+What is the game: A game where the player must avoid incoming enemies or attack them to get a score.
 
 How do you win/lose: There is no way to win, you just survive for as long as possible. To lose you die by colliding with other objects.
 
-What keys are used to play: W for up .
+What keys are used to play: W for up, S for down, A for left and D for right.
 
 What vars, constants and functions are needed?:
 
-Variables: playerYpos, playerSize(Const), playerYspeed, playerXpos(Const) (Only Yspeed will be needed since the player only needs to move up/down)
+Variables: playerYpos, playerSize(Const), playerYspeed, playerXspeed, playerXpos
 gameRun = true // this is for running game and game over
 
 Array: Enemies (old multiple objects for enemy info)
 
 Object:
 enemy Enemy variables
-enemyXpos, enemyYpos, enemySize, enemyXspeed (I will only be needing these axis because the enemy will have a fixed random y position and will move along the x axis)
+enemyXpos, enemyYpos, enemySize, enemyYspeed (I will only be needing these axis because the enemy will have a fixed random X position and will move along the Y axis)
 
 Events: Keydown // runs keyPressed function
 Keyup // runs keyPressed function
